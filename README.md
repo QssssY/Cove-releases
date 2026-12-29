@@ -2,6 +2,8 @@
 
 Cove 是一款 Android 浏览器，支持多标签浏览、网页视频播放和历史续播。这个仓库提供签名安装包和版本说明。
 
+Android 桌面的 Cove 图标采用松绿色底和薄荷色罗盘。应用首页使用青绿山水图。
+
 **[下载最新版 Cove.apk](https://github.com/QssssY/Cove-releases/releases/latest/download/Cove.apk)** · [查看版本说明和历史版本](https://github.com/QssssY/Cove-releases/releases)
 
 ## 安装与更新
